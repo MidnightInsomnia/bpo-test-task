@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\bpo-test-task-database\bpo-test-task-database.csproj" />
+    <ProjectReference Include="..\bpo-test-task-exceptions\bpo-test-task-exceptions.csproj" />
+    <ProjectReference Include="..\bpo-test-task-models\bpo-test-task-models.csproj" />
+    <ProjectReference Include="..\bpo-test-task-utils\bpo-test-task-utils.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.27" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.19.0" />
+  </ItemGroup>
+
+</Project>

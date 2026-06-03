@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="bpo-test-task-api/bpo-test-task-api.csproj" />
+  <Project Path="bpo-test-task-database/bpo-test-task-database.csproj" />
+  <Project Path="bpo-test-task-exceptions/bpo-test-task-exceptions.csproj" />
+  <Project Path="bpo-test-task-models/bpo-test-task-models.csproj" />
+  <Project Path="bpo-test-task-services/bpo-test-task-services.csproj" />
+  <Project Path="bpo-test-task-utils/bpo-test-task-utils.csproj" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
